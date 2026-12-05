@@ -1,0 +1,13 @@
+aws_region        = "ap-southeast-1"
+resource_name     = "dev-env"
+env               = "development"
+owner             = "your-email@example.com"
+instance_type     = "t2.micro"
+root_volume_size  = 8
+
+# Use one SSH option, not both.
+public_key        = null
+existing_key_name = null
+
+# Restrict this to your public IP in production.
+ssh_cidr = "0.0.0.0/0"
